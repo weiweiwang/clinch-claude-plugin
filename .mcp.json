@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "clinch": {
+      "type": "http",
+      "url": "https://api.incubator.blynkai.app/v1/clinch/mcp"
+    }
+  }
+}

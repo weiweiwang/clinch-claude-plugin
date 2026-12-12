@@ -1,0 +1,14 @@
+{
+  "name": "clinch-sales-assistant",
+  "version": "1.0.0",
+  "description": "Connect Clinch for iPhone to Claude. Find sales opportunities that need follow-up, review a deal's timeline before a customer call, and record progress and next actions afterward.",
+  "author": {
+    "name": "BlynkAI",
+    "email": "support@blynkai.app",
+    "url": "https://blynkai.app/"
+  },
+  "homepage": "https://clinch.blynkai.app/",
+  "displayName": "Clinch: AI Sales Assistant",
+  "privacyPolicyUrl": "https://clinch.blynkai.app/privacy",
+  "supportUrl": "https://clinch.blynkai.app/#support"
+}
